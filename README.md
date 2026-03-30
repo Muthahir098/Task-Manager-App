@@ -84,7 +84,7 @@ lib/
 
 1️⃣ Clone the repo
 
-git clone https://github.com/your-username/task-manager-app.git
+git clone https://github.com/Muthahir098/Task-Manager-App.git
 cd task-manager-app
 
 2️⃣ Install dependencies
